@@ -1,0 +1,10 @@
+{
+  "$schema": "../../node_modules/@bike-outliner/extension-kit/schemas/manifest.schema.json",
+  "description": "Commands that clean up pasted text: normalize Unicode, remove invisible characters, straighten quotes and remove diacritics",
+  "author": "Jesse Grosjean",
+  "url": "https://github.com/bike-outliner/example-extensions/tree/main/src/text-cleanup.bkext",
+  "version": "0.1.0",
+  "api_version": "0.0.0",
+  "permissions": [],
+  "host_permissions": []
+}

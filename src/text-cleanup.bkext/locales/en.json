@@ -1,0 +1,12 @@
+{
+  "Commands that clean up pasted text: normalize Unicode, remove invisible characters, straighten quotes and remove diacritics": "Commands that clean up pasted text: normalize Unicode, remove invisible characters, straighten quotes and remove diacritics",
+  "Normalize Unicode": "Normalize Unicode",
+  "Remove Diacritics": "Remove Diacritics",
+  "Remove Invisible Characters": "Remove Invisible Characters",
+  "Straighten Quotes": "Straighten Quotes",
+  "Text Cleanup": "Text Cleanup",
+  "Text: Normalize Unicode": "Text: Normalize Unicode",
+  "Text: Remove Diacritics": "Text: Remove Diacritics",
+  "Text: Remove Invisible Characters": "Text: Remove Invisible Characters",
+  "Text: Straighten Quotes": "Text: Straighten Quotes"
+}
